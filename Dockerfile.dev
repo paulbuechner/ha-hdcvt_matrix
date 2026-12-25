@@ -6,7 +6,7 @@
 #
 #   docker build -f Dockerfile.dev -t hdcvt-matrix-dev .
 #   docker run --rm -v "$PWD:/w" hdcvt-matrix-dev pytest -q
-FROM python:3.13
+FROM python:3.15@sha256:df4a11766eb1fc814c2c6ee97f40f2b1344721187b8ba625cd4339577823c1c3
 
 LABEL org.opencontainers.image.title="ha-hdcvt_matrix dev"
 LABEL org.opencontainers.image.description="Linux test environment for the HDCVT \
